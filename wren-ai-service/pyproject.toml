@@ -23,7 +23,7 @@ orjson = "^3.11.5"
 sf-hamilton = {version = "^1.69.0"}
 aiohttp = {extras = ["speedups"], version = "^3.13.3"}
 ollama-haystack = "^0.0.6"
-langfuse = "^2.43.3"
+langfuse = "^2.56.0"
 ollama = "^0.2.1"
 toml = "^0.10.2"
 cachetools = "^5.5.0"
